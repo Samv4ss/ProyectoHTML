@@ -1,0 +1,102 @@
+/* manejo de etiquetas
+(*)Universal
+(#)id 
+(.)clase
+( )general */
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+   
+}
+
+
+body {
+    background: rgb(0, 0, 0);
+}
+
+#container {
+   background: white;
+   width: 100%;
+   margin: 0px auto;
+
+}
+#header {
+    background: rgb(106, 7, 151);
+    height: auto;
+    
+    text-align: center;;
+    -webkit-text-fill-color: rgb(133, 255, 34);
+    
+    
+}
+#nav {
+    background: rgb(143, 97, 228);
+    height: 30px;
+    text-align: center;
+    height: auto;
+}
+
+#menu {
+    height: 50px;
+    background: rgb(65, 30, 129);
+    color: white;
+    
+    
+}
+
+#menu ul {
+    display: flex;
+    justify-content: center;
+    padding-left: 0;
+}
+
+#menu ul li {
+    float: left;
+    list-style: none;
+    margin: 15px;
+
+}
+#menu a{
+
+    color:white;
+}
+
+#aside {
+    background: rgb(36, 14, 78);
+    height: auto;
+    text-align: center;
+    float: right;
+    width: 20%;
+    min-height: 465px;
+    color: white
+}
+
+#content {
+    background: rgb(105, 95, 196);
+    height: auto;
+    text-align: center;
+    float: left;
+    width: 80%;
+    min-height: 465px;
+}
+
+#descripcion {
+    color:beige;
+}
+
+#footer {
+
+    background: black;
+    height: auto;
+    text-align: center;
+    color: white;
+}
+
+.article {
+    height: auto;
+    text-align: left;
+    border-bottom: 2px solid black;
+    color: white;
+}
